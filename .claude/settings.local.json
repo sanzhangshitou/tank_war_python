@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rm -f _fix_types.py _run_pyright.py _show_lines.py check_lv6.py test_font.py test_game.py test_imports.py pyrightconfig.json requirements.txt)",
+      "Bash(rm -rf .deepseek .vscode \"%SystemDrive%\" src/__pycache__)",
+      "Bash(uv sync *)",
+      "Bash(uv run *)"
+    ]
+  }
+}
